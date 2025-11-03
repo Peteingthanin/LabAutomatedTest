@@ -1,0 +1,249 @@
+{
+  "id": "c871ddd5-8a5a-4d4e-913a-5a3a12276260",
+  "version": "2.0",
+  "name": "Test",
+  "url": "https://www.selenium.dev",
+  "tests": [{
+    "id": "0965a91c-9bbe-4fbc-bf08-f85ac8524f5e",
+    "name": "Test",
+    "commands": [{
+      "id": "c7949b64-82fd-4709-80ea-ab52f07edd71",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "13852aba-f89c-40b0-bc02-7822452aac81",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "551x691",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "b27132d3-fda5-4a8d-8f88-0126b2a0fe4d",
+      "comment": "",
+      "command": "click",
+      "target": "css=.navbar-toggler-icon",
+      "targets": [
+        ["css=.navbar-toggler-icon", "css:finder"],
+        ["xpath=//button/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "cbe31ef4-82b4-4d40-974b-82fb1017179f",
+      "comment": "",
+      "command": "click",
+      "target": "css=.DocSearch-Search-Icon",
+      "targets": [
+        ["css=.DocSearch-Search-Icon", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "5c1d111f-dde0-407d-a373-a3c35fc3a8af",
+      "comment": "",
+      "command": "click",
+      "target": "id=docsearch-input",
+      "targets": [
+        ["id=docsearch-input", "id"],
+        ["css=#docsearch-input", "css:finder"],
+        ["xpath=//input[@id='docsearch-input']", "xpath:attributes"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "e3533b81-f746-41bb-81dc-7123a812332e",
+      "comment": "",
+      "command": "type",
+      "target": "id=docsearch-input",
+      "targets": [
+        ["id=docsearch-input", "id"],
+        ["css=#docsearch-input", "css:finder"],
+        ["xpath=//input[@id='docsearch-input']", "xpath:attributes"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "componennts"
+    }, {
+      "id": "e08d7a59-7693-4665-9459-7c42a0d48a7e",
+      "comment": "",
+      "command": "sendKeys",
+      "target": "id=docsearch-input",
+      "targets": [
+        ["id=docsearch-input", "id"],
+        ["css=#docsearch-input", "css:finder"],
+        ["xpath=//input[@id='docsearch-input']", "xpath:attributes"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "${KEY_ENTER}"
+    }, {
+      "id": "c87597a3-a831-4d03-91a6-0448584c18a7",
+      "comment": "",
+      "command": "click",
+      "target": "css=.img-responsive:nth-child(8) > img",
+      "targets": [
+        ["css=.img-responsive:nth-child(8) > img", "css:finder"],
+        ["xpath=//img[@alt='Basic Communication']", "xpath:img"],
+        ["xpath=//img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "13351f02-fe31-461e-9584-08a572ae76e1",
+      "comment": "",
+      "command": "click",
+      "target": "css=.img-responsive:nth-child(8) > img",
+      "targets": [
+        ["css=.img-responsive:nth-child(8) > img", "css:finder"],
+        ["xpath=//img[@alt='Basic Communication']", "xpath:img"],
+        ["xpath=//img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "55c7916a-6c32-4504-bfb9-51fb4a3553c2",
+      "comment": "",
+      "command": "doubleClick",
+      "target": "css=.img-responsive:nth-child(8) > img",
+      "targets": [
+        ["css=.img-responsive:nth-child(8) > img", "css:finder"],
+        ["xpath=//img[@alt='Basic Communication']", "xpath:img"],
+        ["xpath=//img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "d3161e37-85c0-468e-ab76-98c00af6aba4",
+      "comment": "",
+      "command": "click",
+      "target": "css=html",
+      "targets": [
+        ["css=html", "css:finder"],
+        ["xpath=//html", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "c785d675-d6f9-4ddc-8c89-73d625dc2677",
+      "comment": "",
+      "command": "click",
+      "target": "css=p:nth-child(10)",
+      "targets": [
+        ["css=p:nth-child(10)", "css:finder"],
+        ["xpath=//p[4]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "a23bd81b-182a-423b-8385-8e524a64f3e9",
+      "comment": "",
+      "command": "click",
+      "target": "css=p:nth-child(10)",
+      "targets": [
+        ["css=p:nth-child(10)", "css:finder"],
+        ["xpath=//p[4]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "ed8755eb-806c-4e1b-ac7d-5d51a41ba732",
+      "comment": "",
+      "command": "click",
+      "target": "css=.row:nth-child(3) > .col-lg-3:nth-child(1) .w-100",
+      "targets": [
+        ["css=.row:nth-child(3) > .col-lg-3:nth-child(1) .w-100", "css:finder"],
+        ["xpath=//img[@alt='BrowserStack']", "xpath:img"],
+        ["xpath=//a/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "2d6a958b-e608-48b8-9817-cef2a4bc3ad1",
+      "comment": "",
+      "command": "click",
+      "target": "id=Layer_1",
+      "targets": [
+        ["id=Layer_1", "id"],
+        ["css=#Layer_1", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "26e86532-00f1-43e8-b3ba-fa053ec7449e",
+      "comment": "",
+      "command": "click",
+      "target": "css=.navbar-toggler-icon",
+      "targets": [
+        ["css=.navbar-toggler-icon", "css:finder"],
+        ["xpath=//button/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "73ce013a-86ad-416c-a6cf-ac3a0dcabfbe",
+      "comment": "",
+      "command": "click",
+      "target": "css=.nav-item:nth-child(2) span",
+      "targets": [
+        ["css=.nav-item:nth-child(2) span", "css:finder"],
+        ["xpath=//div[@id='main_navbar']/ul/li[2]/a/span", "xpath:idRelative"],
+        ["xpath=//li[2]/a/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Downloads')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "38947e2d-8527-40da-aa8f-8166828406e5",
+      "comment": "",
+      "command": "click",
+      "target": "css=.col-sm-4:nth-child(1) .card-text:nth-child(3)",
+      "targets": [
+        ["css=.col-sm-4:nth-child(1) .card-text:nth-child(3)", "css:finder"],
+        ["xpath=//p[3]", "xpath:position"],
+        ["xpath=//p[contains(.,'Changelog')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "f81be9db-69a0-4e4d-b594-2c9c963aeb8d",
+      "comment": "",
+      "command": "click",
+      "target": "css=.navbar-toggler-icon",
+      "targets": [
+        ["css=.navbar-toggler-icon", "css:finder"],
+        ["xpath=//button/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "fe2795ed-b78d-4346-885c-79f8fdc1c2c9",
+      "comment": "",
+      "command": "click",
+      "target": "css=.nav-item:nth-child(4) span",
+      "targets": [
+        ["css=.nav-item:nth-child(4) span", "css:finder"],
+        ["xpath=//div[@id='main_navbar']/ul/li[4]/a/span", "xpath:idRelative"],
+        ["xpath=//li[4]/a/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Projects')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "87b37643-f2b8-4575-9f2b-5b970d828d4f",
+      "comment": "",
+      "command": "click",
+      "target": "css=.alert-purple > .w-lg-75",
+      "targets": [
+        ["css=.alert-purple > .w-lg-75", "css:finder"],
+        ["xpath=//div[3]/div/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "59520ca2-2b1b-4ba8-b0f3-1be15a16cddd",
+      "comment": "",
+      "command": "click",
+      "target": "css=.alert-purple",
+      "targets": [
+        ["css=.alert-purple", "css:finder"],
+        ["xpath=//div[3]/div", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "500468d0-aed4-4841-92bd-a9fe9c4b399e",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["0965a91c-9bbe-4fbc-bf08-f85ac8524f5e"]
+  }],
+  "urls": ["https://www.selenium.dev/"],
+  "plugins": []
+}

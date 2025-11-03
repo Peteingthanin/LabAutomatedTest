@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.10.0 on win32)" generated="2025-10-30T15:33:43.900374" rpa="false" schemaversion="5">
+<suite id="s1" name="Test" source="C:\Users\sixso\OneDrive\Documents\Year4\qa\Lab Exercise - Automated UI Testing\RobotTest\test.robot">
+<test id="s1-t1" name="Test opening google.com using Chrome" line="12">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-10-30T15:33:44.373750" level="INFO">Opening browser 'Chrome' to base url 'http://www.youtube.com'.</msg>
+<arg>${url_google}</arg>
+<arg>${browser}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-10-30T15:33:44.372750" elapsed="4.167658"/>
+</kw>
+<status status="PASS" start="2025-10-30T15:33:44.370752" elapsed="4.172669"/>
+</test>
+<test id="s1-t2" name="Get the page title and compare" line="15">
+<kw name="Get Title" owner="SeleniumLibrary">
+<msg time="2025-10-30T15:33:50.561260" level="INFO">${title} = YouTube</msg>
+<var>${title}</var>
+<doc>Returns the title of the current page.</doc>
+<status status="PASS" start="2025-10-30T15:33:48.550416" elapsed="2.010844"/>
+</kw>
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<arg>${title}</arg>
+<arg>YouTube</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="PASS" start="2025-10-30T15:33:50.562259" elapsed="0.000000"/>
+</kw>
+<status status="PASS" start="2025-10-30T15:33:48.549418" elapsed="2.014123"/>
+</test>
+<test id="s1-t3" name="Search using the keyword &quot;Cheese&quot;" line="19">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-10-30T15:33:50.566061" level="INFO">Typing text 'Cheese' into text field 'search_query'.</msg>
+<arg>search_query</arg>
+<arg>Cheese</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-30T15:33:50.565553" elapsed="0.152334"/>
+</kw>
+<kw name="Submit Form" owner="SeleniumLibrary">
+<msg time="2025-10-30T15:33:50.721886" level="INFO">Submitting form 'None'.</msg>
+<doc>Submits a form identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-30T15:33:50.721886" elapsed="0.087979"/>
+</kw>
+<kw name="Get Title" owner="SeleniumLibrary">
+<msg time="2025-10-30T15:33:50.832189" level="INFO">${title} = YouTube</msg>
+<var>${title}</var>
+<doc>Returns the title of the current page.</doc>
+<status status="PASS" start="2025-10-30T15:33:50.810867" elapsed="0.021322"/>
+</kw>
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<arg>${title}</arg>
+<arg>YouTube</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="PASS" start="2025-10-30T15:33:50.832189" elapsed="0.001000"/>
+</kw>
+<status status="PASS" start="2025-10-30T15:33:50.564552" elapsed="0.268637"/>
+</test>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-10-30T15:33:50.834188" elapsed="2.294753"/>
+</kw>
+<status status="PASS" start="2025-10-30T15:33:43.903380" elapsed="9.225561"/>
+</suite>
+<statistics>
+<total>
+<stat pass="3" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Test" id="s1" pass="3" fail="0" skip="0">Test</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
